@@ -1,0 +1,6 @@
+{
+  "name": "GovernmentWater",
+  "description": "Public water grievance submission, complaint tracking, and authority operations dashboard connected to Supabase.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
